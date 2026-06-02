@@ -1,0 +1,7 @@
+node_modules
+library-backend/node_modules
+library-frontend/node_modules
+.env
+library-backend/.env
+dist
+.DS_Store
